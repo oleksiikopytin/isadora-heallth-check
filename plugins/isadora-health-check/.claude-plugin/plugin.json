@@ -1,0 +1,8 @@
+{
+  "name": "isadora-health-check",
+  "version": "1.0.0",
+  "description": "Internal: run the health check of a website we maintain and explain the results.",
+  "author": {
+    "name": "Isadora"
+  }
+}

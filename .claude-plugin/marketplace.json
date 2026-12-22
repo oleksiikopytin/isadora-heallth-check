@@ -1,0 +1,13 @@
+{
+  "name": "isadora-internal",
+  "owner": {
+    "name": "Isadora"
+  },
+  "plugins": [
+    {
+      "name": "isadora-health-check",
+      "source": "./plugins/isadora-health-check",
+      "description": "Internal: run the health check of a website we maintain and explain the results."
+    }
+  ]
+}
